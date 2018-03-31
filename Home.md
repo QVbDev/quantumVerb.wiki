@@ -6,7 +6,7 @@ This wiki contains information for developers as well as users.
 * General Design of the plugin 
 * Setting up the project 
 * Testing the plugin in a DAW 
-* Style guide
+* [Style guide](https://github.com/segwin/quantumVerb/blob/master/StyleGuide.md)
 
 ### Pages for users
 * User guide (user)
