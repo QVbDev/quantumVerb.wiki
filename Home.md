@@ -1,0 +1,25 @@
+# Welcome to the quantumVerb convolution plugin wiki!
+
+We have some information we would like you to know about regarding using as well as developing this convolution plugin.
+This wiki contains information for developers as well as users.
+### Pages for devs
+* General Design of the plugin 
+* Setting up the project 
+* Testing the plugin in a DAW 
+* Style guide
+
+### Pages for users
+* User guide (user)
+
+
+***
+Special thanks to:
+
+* segwin for his major contributions to the project
+* almalh for the fabulous EQ
+* eve for the wicked dropdown menu
+* olivier-pago for the awesome custom sliders
+* ilamen for the unit tests
+* Seld17 for the basic UI layout
+***
+### Warning: considering this plugin was a student project, maintenance of the code or documentation shouldn't be expected.
