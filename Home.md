@@ -19,7 +19,7 @@ Special thanks to:
 * almalh for the fabulous EQ
 * eve for the wicked dropdown menu
 * olivier-pago for the awesome custom sliders
-* ilamen for the unit tests
+* ilamen for the often forgotten unit tests
 * Seld17 for the basic UI layout
 ***
 ### Warning: considering this plugin was a student project, maintenance of the code or documentation shouldn't be expected.
