@@ -11,7 +11,8 @@ This wiki contains information for developers as well as users.
 ### Pages for users
 * User guide (user)
 
-
+### Bugs
+[Known issues](https://github.com/segwin/quantumVerb/wiki/Know-bugs-limitations)
 ***
 Special thanks to:
 
