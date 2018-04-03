@@ -3,7 +3,7 @@
 We have some information we would like you to know about regarding using as well as developing this convolution plugin.
 This wiki contains information for developers as well as users.
 ### Pages for devs
-* [Class documentation](https://segwin.github.io/quantumVerb/)
+* [Class documentation](https://segwin.github.io/quantumVerb/annotated.html)
 * General Design of the plugin
 * Setting up the project
 * [Testing the plugin in a DAW](https://github.com/segwin/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
