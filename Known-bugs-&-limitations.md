@@ -10,6 +10,8 @@ The plugin's state button is not inactivated when bypass is enabled.
 ### Expected behaviour:
 Button should take inactive state (grey) when bypass flag is enabled, active state (blue) when flag is disabled.
 
+***
+
 ## Added IR in dropdown menu disappears from choices
 
 ### Steps to reproduce: 
