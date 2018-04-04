@@ -4,7 +4,7 @@ We have some information we would like you to know about regarding using as well
 This wiki contains information for developers as well as users.
 ### Pages for devs
 * [Class documentation](https://qvbdev.github.io/quantumVerb/)
-* General Design of the plugin
+* General design of the plugin
 * Setting up the project
 * [Setting up the plugin in a DAW](https://github.com/segwin/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
 * [Style guide](https://github.com/segwin/quantumVerb/blob/master/StyleGuide.md)
