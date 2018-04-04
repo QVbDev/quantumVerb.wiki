@@ -7,7 +7,7 @@ This page is merely a starting point for developers that would like to test out 
 ## Downloading the plugin
 1. Download the desired plugin format [here](https://github.com/QVbDev/quantumVerb/releases/tag/v1.0.0)
 
-**NB:** Use `quantumVerb.vst3` for VST3, `quantumVerb.dll` for VST2. If unsure, use VST3 (`quantumVerb.vst3`).
+**NB:** Use `quantumVerb.vst3` for VST3, `quantumVerb.dll` for VST2. If unsure, use VST3.
 
 ## Adding the plugin into _Reaper_
 1. Open _Options_ -> _Preferences_
