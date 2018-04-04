@@ -6,7 +6,7 @@ This wiki contains information for developers as well as users.
 * [Class documentation](https://segwin.github.io/quantumVerb/annotated.html)
 * General Design of the plugin
 * Setting up the project
-* [Testing the plugin in a DAW](https://github.com/segwin/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
+* [Setting up the plugin in a DAW](https://github.com/segwin/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
 * [Style guide](https://github.com/segwin/quantumVerb/blob/master/StyleGuide.md)
 
 ### Pages for users
