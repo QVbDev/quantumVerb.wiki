@@ -17,11 +17,11 @@ This wiki contains information for developers as well as users.
 ***
 Special thanks to:
 
-* segwin for his major contributions to the project
-* almalh for the fabulous EQ
-* eve for the wicked dropdown menu
-* olivier-pago for the awesome custom sliders
-* ilamen for the often forgotten unit tests
-* Seld17 for the basic UI layout
+* [@segwin](https://github.com/segwin) for his major contributions to the project
+* [@almalh](https://github.com/almalh) for the fabulous EQ
+* [@EvaBMilton](https://github.com/EvaBMilton) for the wicked dropdown menu
+* [@olivier-pago](https://github.com/olivier-pago) for the awesome custom sliders
+* [@ilamen](https://github.com/ilamen) for the often forgotten unit tests
+* [@Seld17](https://github.com/Seld17) for the basic UI layout
 ***
 ### Warning: considering this plugin was a student project, maintenance of the code or documentation shouldn't be expected.
