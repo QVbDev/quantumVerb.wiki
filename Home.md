@@ -6,8 +6,8 @@ This wiki contains information for developers as well as users.
 * [Class documentation](https://qvbdev.github.io/quantumVerb/)
 * General design of the plugin
 * [Setting up the project](https://github.com/QVbDev/quantumVerb/blob/master/README.md#user-content-getting-started-using-visual-studio-2017)
-* [Setting up the plugin in a DAW](https://github.com/segwin/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
-* [Style guide](https://github.com/segwin/quantumVerb/blob/master/StyleGuide.md)
+* [Setting up the plugin in a DAW](https://github.com/QVbDev/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
+* [Style guide](https://github.com/QVbDev/quantumVerb/blob/master/StyleGuide.md)
 
 ### Pages for users
 * User guide (user)
