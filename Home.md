@@ -13,7 +13,7 @@ This wiki contains information for developers as well as users.
 * User guide (user)
 
 ### Bugs
-[Known issues](https://github.com/segwin/quantumVerb/wiki/Know-bugs-limitations)
+[Known issues](https://github.com/QVbDev/quantumVerb/wiki/Known-bugs-&-limitations)
 ***
 Special thanks to:
 
