@@ -3,7 +3,7 @@
 We have some information we would like you to know about regarding using as well as developing this convolution plugin.
 This wiki contains information for developers as well as users.
 ### Pages for devs
-* [Class documentation](https://qvbdev.github.io/quantumVerb/)
+* [Class documentation](https://qvbdev.github.io/quantumVerb/docs/)
 * General design of the plugin
 * [Setting up the project](https://github.com/QVbDev/quantumVerb/blob/master/README.md#user-content-getting-started-using-visual-studio-2017)
 * [Setting up the plugin in a DAW](https://github.com/QVbDev/quantumVerb/wiki/Plugin-installation-guide-for-Reaper) 
